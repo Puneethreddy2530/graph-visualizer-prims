@@ -1144,7 +1144,7 @@ if (hasReverseEdge) {
   if (isMobile) {
     return (
       <div className="flex items-center justify-center min-h-screen p-6" style={{ 
-        backgroundImage: 'url(/images/background.webp)',
+        backgroundImage: `url(${process.env.PUBLIC_URL}/images/background.webp)`,
         backgroundSize: 'cover',
         backgroundPosition: 'center',
         backgroundAttachment: 'fixed'
@@ -1174,7 +1174,7 @@ if (hasReverseEdge) {
         className="flex flex-col items-center gap-4 p-6 min-h-screen" 
         style={{ 
           backgroundColor: '#2a273f',
-          backgroundImage: 'url(/images/background.webp)', 
+          backgroundImage: `url(${process.env.PUBLIC_URL}/images/background.webp)`,
           backgroundSize: 'cover', 
           backgroundPosition: 'center',
           backgroundAttachment: 'fixed'
@@ -1772,7 +1772,7 @@ if (hasReverseEdge) {
 
       <div className="flex flex-col gap-3 text-center">
        <button
-  onClick={() => window.open('/assets/Introduction to Algorithms.pdf', '_blank', 'noopener')}
+  onClick={() => window.open(process.env.PUBLIC_URL + '/assets/Introduction to Algorithms.pdf', '_blank', 'noopener')}
   className="py-2 rounded-lg transition-all duration-200 hover:scale-105"
   style={{ backgroundColor: '#9ccfd8', color: '#232136' }}
 >
@@ -1941,11 +1941,11 @@ if (hasReverseEdge) {
       {/* Student 1 */}
       <div className="flex gap-4 mb-4 items-center">
         <img
-          src="/images/member1.jpg"
+          src={process.env.PUBLIC_URL + '/images/member1.jpg'}
           className="w-24 h-24 rounded-lg border-2 border-[#44415a] cursor-zoom-in"
           alt="Member 1"
           title="Click to enlarge"
-          onClick={() => setZoomImage('/images/member1.jpg')}
+          onClick={() => setZoomImage(process.env.PUBLIC_URL + '/images/member1.jpg')}
         />
         <div style={{ color: '#e0def4' }}>
           <p className="font-bold">Pranav Aathrey</p>
@@ -1956,11 +1956,11 @@ if (hasReverseEdge) {
       {/* Student 2 */}
       <div className="flex gap-4 mb-6 items-center">
         <img
-          src="/images/member2.jpg"
+          src={process.env.PUBLIC_URL + '/images/member2.jpg'}
           className="w-24 h-24 rounded-lg border-2 border-[#44415a] cursor-zoom-in"
           alt="Member 2"
           title="Click to enlarge"
-          onClick={() => setZoomImage('/images/member2.jpg')}
+          onClick={() => setZoomImage(process.env.PUBLIC_URL + '/images/member2.jpg')}
         />
         <div style={{ color: '#e0def4' }}>
           <p className="font-bold">Puneeth Reddy T</p>
@@ -1972,11 +1972,11 @@ if (hasReverseEdge) {
       <h4 className="text-lg font-bold text-center mb-3" style={{ color: '#e0def4' }}>Guided By</h4>
       <div className="flex gap-4 mb-6 items-center">
         <img
-          src="/images/member3.jpg"
+          src={process.env.PUBLIC_URL + '/images/member3.jpg'}
           className="w-24 h-24 rounded-lg border-2 border-[#44415a] cursor-zoom-in"
           alt="Dr. Swaminathan Annadurai"
           title="Click to enlarge"
-          onClick={() => setZoomImage('/images/member3.jpg')}
+          onClick={() => setZoomImage(process.env.PUBLIC_URL + '/images/member3.jpg')}
         />
         <div style={{ color: '#e0def4' }}>
           <p className="font-bold">Dr. Swaminathan Annadurai</p>
