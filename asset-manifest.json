@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/graph-visualizer-prims/static/css/main.3f1ecaee.css",
+    "main.js": "/graph-visualizer-prims/static/js/main.1c26c580.js",
+    "static/js/977.8a2deaee.chunk.js": "/graph-visualizer-prims/static/js/977.8a2deaee.chunk.js",
+    "static/js/455.fb350792.chunk.js": "/graph-visualizer-prims/static/js/455.fb350792.chunk.js",
+    "static/js/453.6ced42d7.chunk.js": "/graph-visualizer-prims/static/js/453.6ced42d7.chunk.js",
+    "index.html": "/graph-visualizer-prims/index.html",
+    "main.3f1ecaee.css.map": "/graph-visualizer-prims/static/css/main.3f1ecaee.css.map",
+    "main.1c26c580.js.map": "/graph-visualizer-prims/static/js/main.1c26c580.js.map",
+    "977.8a2deaee.chunk.js.map": "/graph-visualizer-prims/static/js/977.8a2deaee.chunk.js.map",
+    "455.fb350792.chunk.js.map": "/graph-visualizer-prims/static/js/455.fb350792.chunk.js.map",
+    "453.6ced42d7.chunk.js.map": "/graph-visualizer-prims/static/js/453.6ced42d7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3f1ecaee.css",
+    "static/js/main.1c26c580.js"
+  ]
+}
