@@ -1,6 +1,6 @@
 {
-  "homepage": "https://Puneethreddy2530.github.io/prims-visualizer-final",
-  "name": "prims-visualizer",
+  "homepage": "https://puneethreddy2530.github.io/graph-visualizer-prims/",
+  "name": "graph-visualizer-prims",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
